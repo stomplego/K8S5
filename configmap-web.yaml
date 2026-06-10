@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-page-config
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Привет от ConfigMap!</title>
+    </head>
+    <body>
+      <h1>Успех! Веб-страница загружена из ConfigMap.</h1>
+      <p>Этот контент был смонтирован в контейнер nginx.</p>
+    </body>
+    </html>
